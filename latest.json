@@ -1,8 +1,8 @@
 {
     "note":  "KWI application update.",
-    "versionName":  "3.0.11",
-    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.11-2770/KWI-3.0.11-build-2770.apk",
-    "versionCode":  2770,
-    "minSupportedVersionCode":  2770,
+    "versionName":  "3.0.12",
+    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.12-2771/KWI-3.0.12-build-2771.apk",
+    "versionCode":  2771,
+    "minSupportedVersionCode":  2771,
     "forceUpdate":  true
 }
