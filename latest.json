@@ -1,8 +1,8 @@
 {
-    "note":  "KWI agent fix build 2778",
-    "versionName":  "3.0.19",
-    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.19-2778/KWI-3.0.19-build-2778.apk",
-    "versionCode":  2778,
-    "minSupportedVersionCode":  2778,
+    "note":  "Clean APK: agent/OCR/accessibility removed. Agent PC browser link par hai.",
+    "versionName":  "3.0.20",
+    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.20-2779/KWI-3.0.20-build-2779.apk",
+    "versionCode":  2779,
+    "minSupportedVersionCode":  2779,
     "forceUpdate":  true
 }
