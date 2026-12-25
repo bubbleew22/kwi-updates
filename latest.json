@@ -1,8 +1,8 @@
 {
-    "note":  "Tomorrow button always enabled. Dark mode reading row fix. Shift-day 07:00-07:00 Today Reading: evening 18:40-19:20 Shift A, morning 06:40-07:20 Shift B, outside-window photos rejected.",
-    "versionName":  "3.0.18",
-    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.18-2777/KWI-3.0.18-build-2777.apk",
-    "versionCode":  2777,
-    "minSupportedVersionCode":  2777,
+    "note":  "KWI agent fix: Reading Shift button removed, Ask Agent reading only, name Yasir Khan, press plus/resume fill, screen ON wake lock, Accessibility real state, update Cancel/Install/stuck download fix, Tomorrow/dark/timestamp.",
+    "versionName":  "3.0.19",
+    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.19-2778/KWI-3.0.19-build-2778.apk",
+    "versionCode":  2778,
+    "minSupportedVersionCode":  2778,
     "forceUpdate":  true
 }
