@@ -1,5 +1,5 @@
 {
-    "note":  "KWI agent fix: Reading Shift button removed, Ask Agent reading only, name Yasir Khan, press plus/resume fill, screen ON wake lock, Accessibility real state, update Cancel/Install/stuck download fix, Tomorrow/dark/timestamp.",
+    "note":  "KWI agent fix build 2778",
     "versionName":  "3.0.19",
     "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.19-2778/KWI-3.0.19-build-2778.apk",
     "versionCode":  2778,
