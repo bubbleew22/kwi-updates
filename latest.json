@@ -1,8 +1,8 @@
 {
-    "note":  "Clean APK: agent/OCR/accessibility removed. Agent PC browser link par hai.",
-    "versionName":  "3.0.20",
-    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.20-2779/KWI-3.0.20-build-2779.apk",
-    "versionCode":  2779,
-    "minSupportedVersionCode":  2779,
+    "note":  "Clean slim build: built-in agent, OCR, Accessibility and ML Kit removed.",
+    "versionName":  "3.0.21",
+    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.21-2780/KWI-3.0.21-build-2780.apk",
+    "versionCode":  2780,
+    "minSupportedVersionCode":  2780,
     "forceUpdate":  true
 }
