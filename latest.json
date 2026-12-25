@@ -1,8 +1,8 @@
 {
-    "note":  "KWI application update.",
-    "versionName":  "3.0.17",
-    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.17-2776/KWI-3.0.17-build-2776.apk",
-    "versionCode":  2776,
-    "minSupportedVersionCode":  2776,
+    "note":  "Tomorrow button always enabled. Dark mode reading row fix. Shift-day 07:00-07:00 Today Reading: evening 18:40-19:20 Shift A, morning 06:40-07:20 Shift B, outside-window photos rejected.",
+    "versionName":  "3.0.18",
+    "downloadUrl":  "https://github.com/bubbleew22/kwi-updates/releases/download/v3.0.18-2777/KWI-3.0.18-build-2777.apk",
+    "versionCode":  2777,
+    "minSupportedVersionCode":  2777,
     "forceUpdate":  true
 }
